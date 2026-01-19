@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- bootstrap link -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+    <!-- custom style sheet link -->
+     <link rel="stylesheet" href="./style.css">
+</head>
+
+
+<style>
+   .image{
+    width: 100% !important;
+    height: 100% !important;
+   }
+
+   .text{
+    padding-top: 90px;
+   }
+
+   @media(max-width:1000px){
+    .text{
+      flex-direction: column !important;
+      
+    }
+
+    
+   .logos{
+    flex-wrap: wrap !important;
+   }
+   }
+
+   @media(max-width:970px){
+    .text{
+      padding-top: 0px !important;
+      margin-left: -10px !important;
+    }
+
+    .img{
+      margin-left: -20px !important;
+    }
+   }
+
+   @media(max-width:770px){
+      .recipes{
+        flex-direction: column !important;
+      }
+   }
+
+   @media(max-width:1110px){
+    .live, .growth{
+      flex-wrap: wrap !important;
+    }
+   }
+
+   @media(max-width:10px){
+    .icon{
+      margin-left: px !important;
+    }
+   }
+</style>
+<body>
+    
+  <!-- head section start -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-xxl">
+    <a class="navbar-brand" href="#"><img src="./imgs/logo.png" alt="">&nbsp;embedsocial</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav" >
+      <ul class="navbar-nav mx-auto ">
+        <li class="nav-item dropdown">
+          <a class="nav-link btn dropdown-toggle" aria-current="page" href="#" style="color: black;">Platform</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#" style="color: black;">Widgets</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#" style="color: black;">Tempelates</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" style="color: black;">Pricing</a>
+        </li>
+      </ul>
+
+      <a class="btn rounded-1 "href="#" role="button">Login</a>
+      <button type="button" class=" rounded-1 btn btn-primary">Start Free Trial</button>
+    </div>
+  </div>
+</nav> 
+<!-- head section end -->
+
+ <!--hero section start-->
+
+   <div class="container-xxl">
+    <div class="container-xxl" style="background-color: rgb(235, 240, 241);">
+  <div class="row align-items-start text py-1">
+    <div class="col text">
+      <h1 style="font-weight: bolder; color: #444444;
+text-shadow: 1px 0px 1px #CCCCCC, 0px 1px 1px #EEEEEE, 2px 1px 1px #CCCCCC, 1px 2px 1px #EEEEEE, 3px 2px 1px #CCCCCC, 2px 3px 1px #EEEEEE, 4px 3px 1px #CCCCCC, 3px 4px 1px #EEEEEE, 5px 4px 1px #CCCCCC, 4px 5px 1px #EEEEEE, 6px 5px 1px #CCCCCC, 5px 6px 1px #EEEEEE, 7px 6px 1px #CCCCCC;;">Display Instagram Stories on any website, <span style="background-color: yellow;">in seconds.</span></h1>
+      <br><br>
+      <p>Display Instagram Stories Widget on your website, that auto-syncs, and updates each time you add a photo in your active story. </p>
+
+      <br><br>
+      <nav class="navbar ">
+  <div class="container-xxl img-fluid">
+    <form class="d-flex" role="search">
+      <input class="form-control me-0" type="search" placeholder="Search" aria-label="Search"/>
+      <button class=" bg-primary text-white btn btn-outline-success" type="submit" style="width: 60%;">Start free trial</button>
+    </form>
+  </div>
+</nav>
+      </div>
+    <div class="col">
+      <img class="img" src="./imgs/full.png" alt="" style="width: 100%;">
+    </div>
+  </div>
+</div>
+
+    <div class="hero2 px-5 py-5">
+      <p style=" color: gray;  color: #444444;
+      background: #FFFFFF;
+      text-shadow: 1px 0px 1px #CCCCCC, 0px 1px 1px #EEEEEE, 2px 1px 1px #CCCCCC, 1px 2px 1px #EEEEEE, 3px 2px 1px #CCCCCC, 2px 3px 1px #EEEEEE, 4px 3px 1px #CCCCCC, 3px 4px 1px #EEEEEE, 5px 4px 1px #CCCCCC, 4px 5px 1px #EEEEEE, 6px 5px 1px #CCCCCC, 5px 6px 1px #EEEEEE, 7px 6px 1px #CCCCCC;">Join 50.000+ websites that use EmbedSocial to sell more</p>
+      <div class="imgs d-flex gap-4 logos">
+      <img src="./imgs/one.png" alt="">
+      <img src="./imgs/two.png" alt="">
+      <img src="./imgs/three.png" alt="">
+      <img src="./imgs/four.png" alt="">
+      <img src="./imgs/five.png" alt="">
+      <img src="./imgs/six.png" alt="">
+      </div>
+     </div>
+   </div>
+
+   <!-- widgets section start -->
+
+     <div class="container">
+  <div class="row recipes align-items-start">
+    <div class="col">
+      <img class="" src="./imgs/recipes.png" alt="" style="width: 100%; height: 100%;" >
+    </div>
+    <div class="col">
+      <h1 style="font-weight: bolder; color: #444444;
+        background: #FFFFFF;
+        text-shadow: 1px 0px 1px #CCCCCC, 0px 1px 1px #EEEEEE, 2px 1px 1px #CCCCCC, 1px 2px 1px #EEEEEE, 3px 2px 1px #CCCCCC, 2px 3px 1px #EEEEEE, 4px 3px 1px #CCCCCC, 3px 4px 1px #EEEEEE, 5px 4px 1px #CCCCCC, 4px 5px 1px #EEEEEE, 6px 5px 1px #CCCCCC, 5px 6px 1px #EEEEEE, 7px 6px 1px #CCCCCC;">Widgets for every website.</h1>
+
+    <div class=" ">
+        <div class="high" style="padding-top: 25px;">
+        <img src="./imgs/highlights.png" alt=""><p style="display: inline; margin-left: 10px;">Highlights</p>
+      </div>
+
+      <div class="pop" style="padding-top: 25px;">
+        <img src="./imgs/popover.png" alt=""><p style="display: inline; margin-left: 10px;">Popover</p>
+      </div>
+
+      <div class="pop" style="padding-top: 25px;">
+        <img src="./imgs/inline.png" alt=""><p style="display: inline; margin-left: 10px;">Inline slideshows</p>
+      </div>
+
+      <div class="pop" style="padding-top: 25px;">
+        <img src="./imgs/story.png" alt=""><p style="display: inline; margin-left: 10px;">Story list gallery</p>
+      </div>
+
+      <div class="pop" style="padding-top: 25px;">
+        <img src="./imgs/gallery.png" alt=""><p style="display: inline; margin-left: 10px; color: blue;">Carousel gallery</p>
+      </div>
+    </div>
+
+      
+    </div>
+  </div>
+</div>
+
+    <!-- widgets section end -->
+
+    <!-- live section start -->
+
+    <div class="container-xxl text-center py-5" style="background-color: rgb(213, 231, 236); margin-top: 20px;">
+     <div class="row" style="display: block;">
+    <div class="col">
+      <div class="p-3">
+        <h1 style="display: inline;">Let your story live <span style="background-color: yellow; font-weight: bolder;">more than 24h.</span></h1>
+        <p class="py-4">You've worked hard to create a beautiful Instagram story but it disappears in 24 hours? No worries, use our story saver for Instagram to bring them to life on your website.</p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="p-3">
+        <div class="live gap-3" style="display: flex;">
+          <div class="insta">
+            <img src="./imgs/insta.png" alt="">
+          </div>
+
+          <div class="facebook">
+            <img src="./imgs/fb.png" alt="">
+          </div>
+
+          <div class="tiktok">
+            <img src="./imgs/tiktok.png" alt="">
+          </div>
+
+          <div class="twitter">
+            <img src="./imgs/twitter.png" alt="">
+          </div>
+
+          <div class="linkedin">
+            <img src="./imgs/linkedin.png" alt="">
+          </div>          
+
+
+        </div>
+      </div>
+    </div>
+     </div>
+    </div>
+  <!-- live section end -->
+
+  <!-- growth section start -->
+
+  <div class="growth py-5" style="margin-left: 180px;">
+    <h1>Double your <span style="background-color: yellow;">conversions.</span> Double your <span style="background-color: yellow;">growth.</span></h1>
+    <div class="cards d-flex gap-3 py-5">
+      <div class="card" style="width: 18rem;">
+  <div class="card-body">
+    <h5 class="card-title">Brands</h5>
+    <p><img src="./imgs/arrow.png" alt="">&nbsp;&nbsp;Icreases conversions</p>
+    <p class="card-text">Enhance the visual showcase of your products with unique content making visitors convert to buyers.</p>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem;">
+  <div class="card-body">
+    <h5 class="card-title">Marketers</h5>
+    <p><img src="./imgs/clock.png" alt="">&nbsp;&nbsp;Save time</p>
+    <p class="card-text">No more re-purposing, re-cropping or re-uploading the same content from your Instagram stories to your website. </p>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem;">
+  <div class="card-body">
+    <h5 class="card-title">Web designers</h5>
+    <p><img src="./imgs/icon.png" alt="">&nbsp;&nbsp;Fresh content</p>
+    <p class="card-text">Every story you post on Instagram, it is automatically saved in your account. Auto updates you unique content.</p>
+  </div>
+</div>
+    </div>
+
+    <div class="clovin" style="width: 500px; height: 300px; margin-left: 190px;">
+       <center><img src="./imgs/clovin.png" alt=""></center>
+       <p class="py-2">“Storytelling on another level. EmbedStories is great - it takes pride of place on our homepage aggregating stories from our Instagram account. I highly recommend this product. ”.</p>
+       <div class="man d-flex">
+        <center><img src="./imgs/man.png" alt=""></center>
+        <h5 style="padding-bottom: -50px;">Ben Calahen, COO at Clovin</h5>
+       </div>
+    </div>
+  
+
+    <!-- javascript bootstrap link -->
+     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+</body>
+</html>
