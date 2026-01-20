@@ -54,16 +54,64 @@
    }
 
    @media(max-width:1110px){
-    .live, .growth{
+    .live{
       flex-wrap: wrap !important;
     }
    }
 
-   @media(max-width:10px){
-    .icon{
-      margin-left: px !important;
+   @media(max-width:900px){
+       .cards{
+        flex-wrap: wrap !important;
+       }
+
+       .clovin{
+        margin-left: auto !important;
+       }
+   }
+
+   @media(max-width:700px){
+     .growth, .cards, .clovin{
+      margin-left: auto !important;
+      padding-left: 20px !important;
+   }
+
+   .clovin{
+    width: auto !important;
+   }
+  }
+/* 
+   @media(max-width:515px){
+    .growth, .cards, .clovin{
+      padding-left: 50px !important;
+      margin-left: auto !important;
     }
    }
+
+   @media(max-width: 700px){
+      .cards{
+        flex-wrap: wrap !important;
+      }
+
+      .clovin{
+        margin-left: auto !important;
+      }
+   } */
+
+ /* @media(max-width:480px){
+   .clovin{
+    width:200px !important;
+    margin-left: auto !important;
+    padding-left: 20px !important;
+   }
+ } */
+
+
+
+
+
+
+
+
 </style>
 <body>
     
@@ -227,11 +275,11 @@ text-shadow: 1px 0px 1px #CCCCCC, 0px 1px 1px #EEEEEE, 2px 1px 1px #CCCCCC, 1px 
     <h1>Double your <span style="background-color: yellow;">conversions.</span> Double your <span style="background-color: yellow;">growth.</span></h1>
     <div class="cards d-flex gap-3 py-5">
       <div class="card" style="width: 18rem;">
-  <div class="card-body">
-    <h5 class="card-title">Brands</h5>
-    <p><img src="./imgs/arrow.png" alt="">&nbsp;&nbsp;Icreases conversions</p>
-    <p class="card-text">Enhance the visual showcase of your products with unique content making visitors convert to buyers.</p>
-  </div>
+      <div class="card-body">
+      <h5 class="card-title">Brands</h5>
+      <p><img src="./imgs/arrow.png" alt="">&nbsp;&nbsp;Icreases conversions</p>
+      <p class="card-text">Enhance the visual showcase of your products with unique content making visitors convert to buyers.</p>
+    </div>
 </div>
 
 <div class="card" style="width: 18rem;">
@@ -255,10 +303,11 @@ text-shadow: 1px 0px 1px #CCCCCC, 0px 1px 1px #EEEEEE, 2px 1px 1px #CCCCCC, 1px 
        <center><img src="./imgs/clovin.png" alt=""></center>
        <p class="py-2">“Storytelling on another level. EmbedStories is great - it takes pride of place on our homepage aggregating stories from our Instagram account. I highly recommend this product. ”.</p>
        <div class="man d-flex">
-        <center><img src="./imgs/man.png" alt=""></center>
-        <h5 style="padding-bottom: -50px;">Ben Calahen, COO at Clovin</h5>
+        <img class="" src="./imgs/man.png" alt="">
+        <h5 class="py-4 ">Ben Calahen, COO at Clovin</h5>
        </div>
     </div>
+  </div>  
   
 
     <!-- javascript bootstrap link -->
