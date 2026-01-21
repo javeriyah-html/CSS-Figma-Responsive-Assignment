@@ -79,6 +79,31 @@
     width: auto !important;
    }
   }
+
+  @media(max-width:1110px){
+    .fourcards{
+      flex-wrap: wrap !important;
+      gap: 2em;
+    }
+  }
+
+  @media(max-width:980px){
+    .platforms{
+      flex-direction: column !important;
+    }
+  }
+
+  @media(max-width:580px){
+    .image{
+      max-width: 400px!important;
+    }
+
+    .works{
+      max-width: 100% !important;
+    }
+  }
+
+
 /* 
    @media(max-width:515px){
     .growth, .cards, .clovin{
@@ -104,13 +129,6 @@
     padding-left: 20px !important;
    }
  } */
-
-
-
-
-
-
-
 
 </style>
 <body>
@@ -308,9 +326,81 @@ text-shadow: 1px 0px 1px #CCCCCC, 0px 1px 1px #EEEEEE, 2px 1px 1px #CCCCCC, 1px 
        </div>
     </div>
   </div> 
+  <!-- growth section end -->
   
-  <h1>hello world</h1>
-  
+  <!-- tempelates section start -->
+
+  <div class="tempelates py-4" style="background-color: rgb(3, 3, 88); color: white;">
+    <div class="content text-center">
+      <h1 style="font-weight: bolder;">Get started with one of our templates</h1>
+      <p>Start with one of our pre-designed templates. Create, personalize and embed the perfect widget for any page or campaign in just minutes.</p>
+      <div class="btn"><button type="button" class=" my-3 btn btn-primary btn-lg rounded-0">See tempelates demos</button></div>
+    </div>
+
+
+    <!-- card1 -->
+    <div class="fourcards d-flex py-4" style="justify-content: space-evenly;">
+     <div class="card" style="width: 18rem;">
+     <img src="./imgs/popimage.png" class="card-img-top" alt="popover">
+     <div class="card-body">
+     <h5 class="card-title">Popover</h5>
+     <p class="card-text">Mimics the same functionality of the Instagram Highlights on your website.</p>
+     </div>
+     </div>
+
+     <!-- card2 -->
+     <div class="card" style="width: 18rem;">
+     <img src="./imgs/highimage.png" class="card-img-top" alt="highlights">
+     <div class="card-body">
+     <h5 class="card-title">Highlights</h5>
+     <p class="card-text">Mimics the same functionality of the Instagram Highlights on your website.</p>
+     </div>
+     </div>
+
+     <!-- card3 -->
+     <div class="card" style="width: 18rem;">
+     <img src="./imgs/sliderimage.png" class="card-img-top" alt="slider">
+     <div class="card-body">
+     <h5 class="card-title">Slider</h5>
+     <p class="card-text">Display your stories in a full slideshow layout that catches your visitors' attention. </p>
+     </div>
+     </div>
+
+     <!-- card4 -->
+     <div class="card" style="width: 18rem;">
+     <img src="./imgs/galleryimage.png" class="card-img-top" alt="gallery">
+     <div class="card-body">
+     <h5 class="card-title">Gallery</h5>
+     <p class="card-text">One widget with multiple stories and embed them as a full story gallery on your website. </p>
+     </div>
+     </div>
+    </div>
+  </div>
+
+  <!-- tempelates section end -->
+
+  <!-- pltforms section start -->
+
+  <div class="platforms my-5 container-xxl d-flex gap-4" style="background-color: rgb(213, 231, 236);">
+    <div class="works py-5" style="width: 40%;">
+      <h1 style="font-weight: bolder;" class="py-3">Works with 99.9% of web platforms</h1>
+      <p class="py-3">We integrate with tons of other apps, ecoomerce platforms or web builders. Native apps are avaialble, too. </p>
+
+      <div class="chk">
+        <div class="chk1 d-flex">
+        <img src="./imgs/check.png" alt=""><p style="margin-left: 10px;">Works with any website</p>
+        </div>
+
+        <div class="chk2 d-flex">
+        <img src="./imgs/check.png" alt=""><p style="margin-left: 10px;">No coding required to embed</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="imgplatforms py-4" style="width: 40%;">
+      <img class="image" src="./imgs/platforms.png" alt="" style="width: 500px;">
+    </div>
+  </div>
 
     <!-- javascript bootstrap link -->
      <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
